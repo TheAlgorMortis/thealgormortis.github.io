@@ -62,10 +62,11 @@ export default function Home() {
                   LEGO Instructions Animation
                 </h2>
                 <p>
-                  I'm currently working on my honours project, which involves
-                  designing and buidling a desktop app that takes PDF LEGO
-                  instructions and converts them to live, steppable 3D
-                  animations.
+                  For my honours project, I built the L3 Suite, a desktop app
+                  that turns LEGO instructions written as code into interactive
+                  3D animations you can step through. It includes a prototype
+                  scanner that drafts the code from PDF manuals or instruction
+                  images.
                 </p>
                 <video
                   src="/hoproj/clicks.webm"
@@ -126,8 +127,9 @@ export default function Home() {
                   first-year second-semester module for Computer Science
                   students at Stellenbosch University. I was tasked with writing
                   a LaTeX specification, a reference implementation, and a test
-                  case suite. In the second half of 2026, I will be responsible
-                  for answering questions and marking projects.
+                  case suite. In the second half of 2026, I answered student
+                  questions, resolved issues, marked projects, and set and
+                  invigilated project-related tests.
                 </p>
                 <button
                   className="outerButton"
@@ -140,9 +142,9 @@ export default function Home() {
                   Machine Learning TA
                 </h2>
                 <p>
-                  I am currently a teaching assistant for a Machine Learning
-                  module, where I help students with assignments and invigilate
-                  assignment tests and exams.
+                  I worked as a teaching assistant for a Machine Learning
+                  module, where I helped students with assignments and
+                  invigilated assignment tests and exams.
                 </p>
               </div>
               {/* Hackathon winner */}

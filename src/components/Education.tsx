@@ -11,7 +11,7 @@ import { FaPython } from "react-icons/fa";
 import { TbMathIntegralX } from "react-icons/tb";
 import { FaDice } from "react-icons/fa";
 import { FaBalanceScale } from "react-icons/fa";
-import { PiVectorTwoFill } from "react-icons/pi";
+import { PiLego, PiVectorTwoFill } from "react-icons/pi";
 import { MdOutlineScience } from "react-icons/md";
 import { FaJava } from "react-icons/fa";
 import { TbMatrix } from "react-icons/tb";
@@ -130,7 +130,7 @@ export default function Education() {
  * Only the selected academic year is shown beneath the button row.
  */
 function UniversityMarksSwitcher() {
-  const [activeYear, setActiveYear] = useState<UniversityYearKey>("year1");
+  const [activeYear, setActiveYear] = useState<UniversityYearKey>("honours");
   const activeConfig = universityMarksByYear[activeYear];
 
   return (
@@ -155,10 +155,26 @@ function UniversityMarksSwitcher() {
           </button>
         ))}
       </div>
-      <UniMarksPanel
-        marks1={activeConfig.marks1}
-        marks2={activeConfig.marks2}
-      />
+      <div className="yearMarksPanel">
+        <UniMarksPanel
+          marks1={activeConfig.marks1}
+          marks2={activeConfig.marks2}
+        />
+        {activeYear === "honours" && (
+          <div className="borderBox honoursProjectBar">
+            <h3 className="sectionBlockHeading">
+              <PiLego aria-hidden="true" />
+              Honours Project
+            </h3>
+            <span>
+              Final mark: <strong>93%</strong>
+            </span>
+            <Link className="outerButton" to="/experience/projects_university/LLL">
+              View Honours Project
+            </Link>
+          </div>
+        )}
+      </div>
     </div>
   );
 }
@@ -310,14 +326,13 @@ function UniPanel() {
         <div className="borderBox">
           <h2 className="sectionSubHeading">BSc (Hons) Computer Science</h2>
           <p>
-            In 2026, I am studying my honours in Computer Science at
-            Stellenbosch University. I am currently working on my honours
-            project, which involves generating 3D animations of LEGO instruction
-            animations from the official PDF instructions. I am under the
-            supervision of Professor Lynette van Zijl.
+            In 2026, I studied Computer Science Honours at Stellenbosch
+            University. For my honours project, I built the L3 Suite, a desktop
+            app for creating interactive 3D animations of LEGO instructions,
+            under the supervision of Professor Lynette van Zijl.
           </p>
           <p>
-            This year, I will be working as the head project demi for a
+            That year, I worked as the head project demi for a
             first-year Computer Science module, as well as a general demi for a
             third-year Machine Learning module.
           </p>
@@ -333,8 +348,8 @@ function UniPanel() {
           <p>
             During my studies, I was awarded a full cost scholarship by Investec
             Bank for my high academic achievement, allowing me to continue my
-            studies from my second year onwards. After finishing my honours
-            year, I will also be working for them.
+            studies from my second year onwards. I will join Investec as a
+            Software Engineer in January 2027.
           </p>
           <div className="flexRow">
             <a

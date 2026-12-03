@@ -269,35 +269,32 @@
         "name": "Computer Science 144 Head Project Demi",
         "id": "demi_project",
         "timeframe": "November 2025 - November 2026",
-        "brief": "Developing the project, its reference implementation, the specification, and test script / suite for first-year students at Stellenbosch University.",
+        "brief": "I developed and ran the first-year CS144 semester project at Stellenbosch University, including its specification, reference implementation, test suite, and marking script.",
         "icon": "DEMI",
         "points": [
           {
-            "text": "At the end of 2025, I began working with Prof. Lynette van Zijl and later Prof. van der Merwe in developing the Computer Science 144 semester project that first-year Computer Science students will receive during the module in their second semester."
+            "text": "At the end of 2025, I began working with Prof. Lynette van Zijl and later Prof. van der Merwe to develop the Computer Science 144 project for first-year students in their second semester."
           },
           {
-            "text": "The students will be required to implement a Python program, the nature thereof I will share here when I am permitted. I was tasked with designing a project suitable for the skill level of first-years that focused on Object-Oriented Programming principles. I had to design a unique project that students could not simply download a solution for."
+            "text": "The students had to implement a Python program. I designed an original project suited to first-year students that focused on object-oriented programming principles."
           },
           {
             "text": "As part of this process, I developed a full implementation of the project, called the Oracle, which acted as the true, 'correct' solution of the project. The Oracle was used to develop the test suite, so that the outputs would exactly match that of what the program was meant to generate."
           },
           {
-            "text": "I also wrote a marking script that would automatically mark all student submissions, as the students' code was specified to behave deterministically. This script will mark student submissions by running their solution through test suites applicable to the given submission, and give them a mark determined by a weighted sum of their pass rate in each test-case category."
+            "text": "I also wrote a script to mark student submissions automatically. It ran each submission against the relevant test suites and calculated a mark using the weighted pass rates across test categories."
           },
           {
-            "text": "This marking script also acts as a tool that students can use to check their own code before submission, with the incomplete test-suite."
+            "text": "Students could also use the marking script with a subset of the tests to check their code before submission."
           },
           {
             "text": "I wrote the student specification for the project in LaTeX, as required by the professors, that strictly detailed what the students were to implement."
           },
           {
-            "text": "In the second semester of 2026, I will be tasked with running the project, which will entail running Q&A sessions, answering student query emails, resolving issues, and handling the project-marking (using the marking script) on a weekly basis."
+            "text": "In the second semester of 2026, I ran the project. I held Q&A sessions, answered student emails, resolved issues, marked projects weekly using the marking script, and set and invigilated project-related tests."
           },
           {
             "text": "Overall, this project has given me some great Software Engineering practice, as I've learned to work with clients (the professors), write a formal specification, spend a large amount of time on correctness testing (both for the Oracle and the students' implementation), and conform to time constraints. It has also been the most significant engineering project that I have done with high stakes that are not just about University marks."
-          },
-          {
-            "text": "I am looking forward to the latter half of the year, where I will have the honour of running this project for a couple hundred students."
           }
         ]
       },
@@ -305,7 +302,7 @@
         "name": "Computer Science 315 Demi",
         "id": "demi-ml",
         "timeframe": "February - June 2026",
-        "brief": "General demi for the CS315 Machine Learning module at Stellenbosch University, where I assist students during weekly tutorials and invigilate students during assignment tests and exams.",
+        "brief": "I worked as a demi for the CS315 Machine Learning module at Stellenbosch University, where I helped students during weekly tutorials and invigilated assignment tests and exams.",
         "icon": "DEMI"
       }
     ],
@@ -414,28 +411,25 @@
         "name": "LEGO Instructions Animation",
         "id": "LLL",
         "timeframe": "2026",
-        "brief": "My honours project. A tool that takes PDF LEGO instructions and converts them to live, steppable 3D animations.",
+        "brief": "My honours project, the L3 Suite, turns LEGO instructions written as code into interactive 3D animations. It also includes a prototype scanner that generates a first draft of the code from PDF manuals or instruction images.",
         "icon": "LEGO",
         "points": [
           {
-            "text": "I am currently working on my honours project under the supervision of Lynette van Zijl. The goal of the project is to take official LEGO instructions and do some magic to turn those instructions into 3D animations."
+            "text": "I built the L3 Suite under the supervision of Lynette van Zijl. The idea was to make LEGO instructions easier to follow by letting you rotate the build, step forward and backward through the instructions, and watch how each part moves into place. You can also export the animation as an MP4."
           },
           {
-            "text": "The way this has been achieved is via an intermediate language of my own design, called LLL. This language allows users to write code that describes operations over LEGO sets, like spawning parts, creating partial builds, duplicating partial builds, attaching parts, and more. This provides a user-friendly text-based way of describing instructions in a way that can be meaningfully interpreted by a graphics engine."
+            "text": "To describe the instructions, I designed L3, short for Lynette’s LEGO Language. It lets you write code to add parts, assemble and duplicate partial builds, and attach them to one another. I built a translator in C# that converts L3 into a lower-level format called LAL, which the Godot animation engine uses to play back the build."
           },
           {
             "src": "hoproj/lll.png",
-            "caption": "An example of the LLL language."
+            "caption": "An example of the L3 language."
           },
           {
-            "text": "This language gets translated down to an intermediate representation called the LAL via a translator built in C#. The LAL is parsed into a dictionary in the Godot game engine, where GDScript processes it and produces the live animation."
+            "text": "I also built a prototype scanner that uses computer vision to draft L3 code from official LEGO manuals. In testing, it picked up most of the operations for adding parts and managing partial builds, but it only worked out about half of the attachments correctly. The app lets you review and correct the generated instructions as you go."
           },
           {
             "vid": "hoproj/clicks.webm",
             "caption": "A video of an animation produced by the program."
-          },
-          {
-            "text": "Note that this project isn't complete, as it's my year project for 2026. In June, I will be working on tooling to convert official LEGO instructions to LLL via PDF parsing and computer vision. I will share more details on this as I go."
           }
         ]
       },

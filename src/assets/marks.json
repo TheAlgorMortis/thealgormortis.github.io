@@ -148,9 +148,9 @@
     }
   ],
   "Honours2": [
-    { "id": 43, "name": "745: Compilers", "mark": "TBC", "icon": "PILER" },
-    { "id": 44, "name": "741: Machine Learning", "mark": "TBC", "icon": "MS" },
-    { "id": 45, "name": "792: Computer Vision", "mark": "TBC", "icon": "CV" }
+    { "id": 43, "name": "745: Compilers", "mark": "89%", "icon": "PILER" },
+    { "id": 44, "name": "741: Machine Learning", "mark": "81%", "icon": "MS" },
+    { "id": 45, "name": "792: Computer Vision", "mark": "79%", "icon": "CV" }
   ],
   "NSC": [
     {
